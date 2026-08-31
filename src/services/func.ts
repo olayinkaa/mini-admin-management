@@ -5,7 +5,7 @@ import { IBusinessType, IUser } from "@/types/response";
 export const UserAPI = {
     getUsers: async (params: Record<string, any>) => {
         try {
-            const res: ApiPaginatedResponse<IUser[]> = await axiosInstance.get("/users", {
+            const res: ApiPaginatedResponse<IUser> = await axiosInstance.get("/users", {
                 params,
             });
             return res.data.data;
