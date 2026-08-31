@@ -1,0 +1,3 @@
+.stat-card-icon {
+  @apply text-primary bg-slate size-6 rounded-full
+}

@@ -1,0 +1,100 @@
+:root {
+    --page-width: 1380px;
+}
+
+@theme {
+     --color-dark: #000000;
+     /*  */
+    --color-primary: #0765FF;
+    --color-primary-100: #DEE9FF;
+    --color-primary-200: #E9F1FF;
+    --color-primary-300:#1D50A5;
+    /*  */
+    --color-danger: #E7000B;
+    --color-danger-100: #FFC9C9;
+    --color-danger-200: #FECACA;
+    --color-danger-300: #DC3C3F;
+    --color-danger-400: #7F1D1D;
+    --color-danger-600: #82181A;
+    --color-danger-700: #991B1B;
+    /*  */
+    --color-success: #039836;
+    /*  */
+    --color-secondary: #C1C1C1;
+    --color-secondary-200: #E5E7EB;
+    --color-secondary-300: #EAECF0;
+    --color-secondary-400: #475467;
+    /*  */
+    --color-slate: #F2F4F7;
+    --color-slate-50: #f7f7f7;
+    --color-slate-100: #f2f4f7;
+    --color-slate-150: #F4F4F4;
+    --color-slate-200: #fafafa;
+    --color-slate-300: #d0d5dd;
+    --color-slate-400: #F8F9FA;
+    --color-slate-500: #98a2b3;
+    --color-slate-600: #475467;
+    --color-slate-700: #344054;
+    --color-slate-800: #838383;
+    --color-slate-900: #7d7d7d;
+    --color-slate-text: #888888;
+  
+    /*  */
+    --color-warning: #FFFAEB;
+    --color-warning-400: #894B00;
+    --color-warning-500: #733E0A;
+    
+    /*  */
+    --text-h1: 32px;
+    --text-h1--line-height: 38px;
+    --text-h1--letter-spacing: -0.01;
+
+    --text-h2: 28px;
+    --text-h2--line-height: 36.99px;
+    --text-h2--letter-spacing: -3%;
+
+    --text-24: 24px;
+    --text-24--line-height: 24px;
+    --text-24--letter-spacing: -1%;
+
+    --text-h3: 20px;
+    --text-h3--line-height: 100%;
+    --text-h3--letter-spacing: -2%;
+
+    --text-h4: 18px;
+    --text-h4--line-height: 28px;
+    --text-h4--letter-spacing: -2%;
+
+    --text-h5: 16px;
+    --text-h5--line-height: 100%;
+    --text-h5--letter-spacing: -5%;
+
+    --text-plg: 16px;
+    --text-plg--line-height: 30px;
+    --text-plg--letter-spacing: -0.01;
+
+    --text-pmd: 14px;
+    --text-pmd--line-height: 21px;
+    --text-pmd--letter-spacing: -0.01;
+
+    --text-psm: 13px;
+    --text-psm--line-height: 19.5px;
+    --text-psm--letter-spacing: -0.01;
+
+    --text-18: 18px;
+    --text-18--line-height: 28px;
+    --text-18--letter-spacing: -0.01;
+    
+    /* Border radius */
+
+    --radius-nrs-xxs: 8px;
+    --radius-nrs-xs: 10px;
+    --radius-nrs-sm: 12px;
+    --radius-nrs-md: 20px;
+
+    /* --shadow-custom-inset: 0px -3px 6px 0px #0000001f inset; */
+}
+
+.dark {
+    --color-danger: #E7000B;
+}

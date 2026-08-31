@@ -1,0 +1,16 @@
+@utility flex-center {
+    @apply items-center justify-center;
+}
+
+@utility container {
+  margin-inline: auto; /* Centers the container (mx-auto) */
+  padding-inline: 2rem; /* Adds default horizontal padding */
+  width: 100%;
+
+  /* Customizing max-widths at specific breakpoints */
+  @variant sm { max-width: 640px; }
+  @variant md { max-width: 768px; }
+  @variant lg { max-width: 1024px; }
+  @variant xl { max-width: 1280px; }
+  @variant 2xl { max-width: 1380px; }
+}

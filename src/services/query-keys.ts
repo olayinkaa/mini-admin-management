@@ -1,5 +1,6 @@
 enum QueryKeys {
-  USERS = "USERS",
+    USERS = "USERS",
+    BUSINESS_TYPES = "BUSINESS_TYPES",
 }
 
 export default QueryKeys;
