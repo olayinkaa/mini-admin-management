@@ -136,7 +136,7 @@ export default function BusinessTypeTable() {
                 <div className="min-w-full overflow-auto">
                     <DataTable.Header>
                         <DataTable.Search
-                            placeholder="Search by First name, Last name, Business name ..."
+                            placeholder="Search business types..."
                             value={globalFilter?.trim() ?? ""}
                             onChange={(value) => setGlobalFilter(String(value))}
                             debounce={1000}
