@@ -179,10 +179,12 @@ function DisplayDetail({
     description: string | ReactNode;
 }) {
     return (
-        <div className="flex flex-col gap-1 border-b border-dashed pb-4 sm:flex-row sm:items-center sm:justify-between">
-            <span className="text-pmd text-slate-800">{label}</span>
+        <div className="flex flex-col gap-1 border-b border-dashed pb-4 sm:flex-row sm:items-start sm:justify-between">
+            <span className="text-pmd shrink-0 text-slate-800">{label}</span>
             {typeof description === "string" ? (
-                <span className="text-plg font-semibold text-black">{description}</span>
+                <span className="text-plg font-semibold wrap-break-word text-black sm:max-w-[65%] sm:text-right">
+                    {description}
+                </span>
             ) : (
                 description
             )}
