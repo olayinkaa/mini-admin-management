@@ -84,6 +84,10 @@ export default function UserDetailModal() {
                         description={formData?.phone || "---"}
                     />
                     <DisplayDetail
+                        label="Address"
+                        description={formData?.address || "---"}
+                    />
+                    <DisplayDetail
                         label="User Type"
                         description={capitalize(formData?.userType) || "---"}
                     />
