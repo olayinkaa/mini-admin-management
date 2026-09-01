@@ -14,6 +14,7 @@ const buttonVariants = cva(
                 primary: "bg-primary text-primary-foreground hover:bg-primary/80",
                 default:
                     "opacity-100 text-white font-medium bg-primary bg-[linear-gradient(180deg,_rgba(131,178,255,0.2)_0%,_rgba(4,51,128,0.2)_100%)] shadow-[inset_0px_-3px_4px_0px_#0094FF] active:scale-[0.98] transition-transform duration-0",
+                dark: "opacity-100 text-white font-medium bg-dark  active:scale-[0.98] transition-transform duration-0",
                 success: "bg-success text-white shadow-custom-inset hover:bg-success/90",
                 danger: "bg-danger text-danger-foreground shadow-custom-inset hover:bg-danger/90",
                 slate: "transition-active border-secondary rounded-md border-[0.5px] bg-[#F4F4F4] px-4 py-2 text-sm font-medium shadow-[inset_0_-3px_6px_0_rgba(0,0,0,0.12)] active:translate-y-px",
@@ -45,7 +46,7 @@ const buttonVariants = cva(
                 true: "w-full",
             },
             disabled: {
-                true: "disabled:cursor-not-allowed disabled:bg-primary disabled:opacity-50 ",
+                true: "disabled:cursor-not-allowed disabled:opacity-50 ",
             },
         },
         defaultVariants: {

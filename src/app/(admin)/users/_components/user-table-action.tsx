@@ -20,7 +20,7 @@ export default function UserTableAction({ data }: { data: IUser }) {
 
     const [showAlert, setShowAlert] = useState(false);
 
-    const { mutate: deleteUser, isPending } = useMutation<any, ApiError<any>, any>(
+    const { mutate: deleteUser, isPending } = useMutation<any, ApiError, any>(
         userMutation.deleteUser
     );
 
@@ -30,7 +30,7 @@ export default function UserTableAction({ data }: { data: IUser }) {
                 id: data?.id,
             },
             {
-                onSuccess: (res) => {
+                onSuccess: () => {
                     toast.success("User successfully deleted");
                     setShowAlert(false);
                 },

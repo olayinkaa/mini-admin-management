@@ -8,6 +8,7 @@ import { IBusinessType } from "@/types/response";
 import { useQuery } from "@tanstack/react-query";
 import { ColumnDef, PaginationState, VisibilityState } from "@tanstack/react-table";
 import { format, parseISO } from "date-fns";
+import BusinessTypeTableAction from "./table-action";
 
 export default function BusinessTypeTable() {
     const [globalFilter, setGlobalFilter] = useState("");
@@ -104,14 +105,13 @@ export default function BusinessTypeTable() {
                     );
                 },
             },
-
-            // {
-            //     header: "Action",
-            //     id: "action",
-            //     cell: ({ row }) => {
-            //         return <UserTableAction data={row?.original} />;
-            //     },
-            // },
+            {
+                header: "Action",
+                id: "action",
+                cell: ({ row }) => {
+                    return <BusinessTypeTableAction data={row?.original} />;
+                },
+            },
         ],
         []
     );

@@ -9,4 +9,4 @@ export type ApiResponse<T = any> = AxiosResponse<IApiResponse<T>>;
 // Paginated Response Alias
 export type ApiPaginatedResponse<T> = ApiResponse<IPagination<T>>;
 
-export type ApiError<S = any> = AxiosError<IApiResponse<any>>;
+export type ApiError = AxiosError<IApiResponse<any>>;
